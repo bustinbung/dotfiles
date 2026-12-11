@@ -6,94 +6,77 @@
 # Window
 meh - w ; window
 window < escape ; default
-window < meh - w ; default
 
-meh - h : omniwmctl command focus left
-meh - j : omniwmctl command focus down
-meh - k : omniwmctl command focus up
-meh - l : omniwmctl command focus right
-window < h : omniwmctl command focus left
-window < j : omniwmctl command focus down
-window < k : omniwmctl command focus up
-window < l : omniwmctl command focus right
+meh - h : paneru send-cmd window focus west
+meh - j : paneru send-cmd window focus south
+meh - k : paneru send-cmd window focus north
+meh - l : paneru send-cmd window focus east
 
-meh + cmd - h : omniwmctl command move-column left
-meh + cmd - j : omniwmctl command move-column down
-meh + cmd - k : omniwmctl command move-column up
-meh + cmd - l : omniwmctl command move-column right
-window < cmd - h : omniwmctl command move-column left
-window < cmd - j : omniwmctl command move-column down
-window < cmd - k : omniwmctl command move-column up
-window < cmd - l : omniwmctl command move-column right
+meh + cmd - h : paneru send-cmd window swap west
+meh + cmd - j : paneru send-cmd window swap south
+meh + cmd - k : paneru send-cmd window swap north
+meh + cmd - l : paneru send-cmd window swap east
 
-meh - f : omniwmctl command toggle-container-full-primary-span
-window < f : omniwmctl command toggle-container-full-primary-span
+meh - f : paneru send-cmd window fullwidth
+meh - c : paneru send-cmd window center
+meh - m : paneru send-cmd window manage
+meh + cmd - m : paneru send-cmd window togglefloatlayer
 
 # minus
-meh - 0x1b : omniwmctl command cycle-size backward
+meh - 0x1b : paneru send-cmd window shrink
 # plus
-meh - 0x18 : omniwmctl command cycle-size forward
-window < 0x1b : omniwmctl command cycle-size backward
-window < 0x18 : omniwmctl command cycle-size forward
-
-meh - m : omniwmctl command toggle-focused-window-floating
-window < m : omniwmctl command toggle-focused-window-floating
+meh - 0x18 : paneru send-cmd window grow
 
 # comma
-meh - 0x2b : omniwm command consume-window-into-column
+meh - 0x2b : paneru send-cmd window stack
 # period
-meh - 0x2f : omniwm command expel-window-from-column
-# left bracket
-meh - 0x21 : omniwm command consume-or-expel-window-left
-# right bracket
-meh - 0x1e : omniwm command consume-or-expel-window-right
-# # slash
-# meh - 0x2c : nehirctl command balance-sizes
-window < 0x2b : omniwm command consume-window-into-column
-window < 0x2f : omniwm command expel-window-from-column
-window < 0x2c : omniwm command balance-sizes
-window < 0x21 : omniwm command consume-or-expel-window-left
-window < 0x1e : omniwm command consume-or-expel-window-right
-
-meh - o : omniwmctl command toggle-overview
+meh - 0x2f : paneru send-cmd window unstack
+# slash
+meh - 0x2c : paneru send-cmd window equalize
 
 # Workspaces
-meh - 1 : omniwmctl command switch-workspace 1
-meh - 2 : omniwmctl command switch-workspace 2
-meh - 3 : omniwmctl command switch-workspace 3
-meh - 4 : omniwmctl command switch-workspace 4
-meh - 5 : omniwmctl command switch-workspace 5
-meh - 6 : omniwmctl command switch-workspace 6
-meh - 7 : omniwmctl command switch-workspace 7
-meh - 8 : omniwmctl command switch-workspace 8
-meh - 9 : omniwmctl command switch-workspace 9
-meh - 0 : omniwmctl command switch-workspace 10
+meh - 1 : paneru send-cmd window virtualnum 1
+meh - 2 : paneru send-cmd window virtualnum 2
+meh - 3 : paneru send-cmd window virtualnum 3
+meh - 4 : paneru send-cmd window virtualnum 4
+meh - 5 : paneru send-cmd window virtualnum 5
+meh - 6 : paneru send-cmd window virtualnum 6
+meh - 7 : paneru send-cmd window virtualnum 7
+meh - 8 : paneru send-cmd window virtualnum 8
+meh - 9 : paneru send-cmd window virtualnum 9
+meh - 0 : paneru send-cmd window virtualnum 10
 
-meh - pageup: omniwmctl command switch-workspace next
-meh - pagedown: omniwmctl command switch-workspace prev
-meh - i : omniwmctl command switch-workspace next
-meh - u : omniwmctl command switch-workspace prev
+meh + cmd - 1 : paneru send-cmd window virtualmovenum 1
+meh + cmd - 2 : paneru send-cmd window virtualmovenum 2
+meh + cmd - 3 : paneru send-cmd window virtualmovenum 3
+meh + cmd - 4 : paneru send-cmd window virtualmovenum 4
+meh + cmd - 5 : paneru send-cmd window virtualmovenum 5
+meh + cmd - 6 : paneru send-cmd window virtualmovenum 6
+meh + cmd - 7 : paneru send-cmd window virtualmovenum 7
+meh + cmd - 8 : paneru send-cmd window virtualmovenum 8
+meh + cmd - 9 : paneru send-cmd window virtualmovenum 9
+meh + cmd - 0 : paneru send-cmd window virtualmovenum 10
 
-meh + cmd - 1 : omniwmctl command move-to-workspace 1
-meh + cmd - 2 : omniwmctl command move-to-workspace 2
-meh + cmd - 3 : omniwmctl command move-to-workspace 3
-meh + cmd - 4 : omniwmctl command move-to-workspace 4
-meh + cmd - 5 : omniwmctl command move-to-workspace 5
-meh + cmd - 6 : omniwmctl command move-to-workspace 6
-meh + cmd - 7 : omniwmctl command move-to-workspace 7
-meh + cmd - 8 : omniwmctl command move-to-workspace 8
-meh + cmd - 9 : omniwmctl command move-to-workspace 9
-meh + cmd - 0 : omniwmctl command move-to-workspace 10
+meh - pageup: paneru send-cmd window virtual north
+meh - pagedown: paneru send-cmd window virtual south
+meh - i : paneru send-cmd window virtual north
+meh - u : paneru send-cmd window virtual south
 
-meh + cmd - pageup: omniwmctl command move-to-workspace down
-meh + cmd - pagedown: omniwmctl command move-to-workspace up
-meh + cmd - i : omniwmctl command move-to-workspace down
-meh + cmd - u : omniwmctl command move-to-workspace up
+meh + cmd - pageup: paneru send-cmd window virtualmove south
+meh + cmd - pagedown: paneru send-cmd window virtualmove north
+meh + cmd - i : paneru send-cmd window virtualmove south
+meh + cmd - u : paneru send-cmd window virtualmove north
 
-# meh - 0x21 : omniwmctl command focus-monitor prev
-# meh - 0x1e : omniwmctl command focus-monitor next
+# [
+meh - 0x21: paneru send-cmd mouse nextdisplay
+meh + cmd - 0x21: paneru send-cmd window nextdisplay && paneru send-cmd mouse nextdisplay
 
-meh - y : omniwmctl command open-menu-anywhere
+meh - n : paneru send-cmd desktop focus south
+meh - p : paneru send-cmd desktop focus north
+meh + cmd - n : paneru send-cmd desktop move south
+meh + cmd - p : paneru send-cmd desktop move north
+
+meh - o : paneru send-cmd overview
 
 # Apps
 meh - t : osascript -e 'tell application "Ghostty"' -e 'new window' -e 'activate' -e 'end tell'
@@ -105,4 +88,4 @@ meh - 0x29 ; service
 service < escape ; default
 
 service < s : skhd -r; skhd -k "escape"
-# service < p : paneru restart ; skhd -k "escape"
+service < p : paneru restart ; skhd -k "escape"
