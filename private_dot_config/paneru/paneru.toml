@@ -20,7 +20,12 @@ left = 4
 right = 4
 
 [windows]
-[windows.all]
-title = ".*"
-vertical_padding = 2
-horizontal_padding = 2
+[windows.bitwarden]
+bundle_id = "com.bitwarden.desktop"
+title = "^Bitwarden$"
+floating = true
+
+[windows.waterfox]
+bundle_id = "net.waterfox.waterfox"
+title = "^Extension: \\(Bitwarden Password Manager\\).*"
+floating = true
