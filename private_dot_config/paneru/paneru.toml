@@ -1,13 +1,15 @@
 [options]
 focus_follows_mouse = true
-mouse_follows_focus = false
+mouse_follows_focus = true
 animation_speed = 15
 sliver_width = 1
+reap_empty_workspaces = true
 
-[swipe]
 [swipe.gesture]
-fingers_count = 0
+fingers_count = 4
 vertical = false
+paging = true
+page_distance_cm = 1.0
 
 [bindings]
 
