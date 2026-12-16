@@ -22,6 +22,7 @@ meh - c : paneru send-cmd window center
 meh - m : paneru send-cmd window manage
 meh + cmd - m : paneru send-cmd window togglefloatlayer
 
+meh - r : paneru send-cmd window resize
 # minus
 meh - 0x1b : paneru send-cmd window shrink
 # plus
