@@ -12,6 +12,9 @@ vertical = false
 paging = true
 page_distance_cm = 1.0
 
+[swipe.scroll]
+modifier = "rcmd"
+
 [bindings]
 
 [padding]
