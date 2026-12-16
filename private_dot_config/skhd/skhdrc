@@ -68,8 +68,8 @@ meh + cmd - i : paneru send-cmd window virtualmove south
 meh + cmd - u : paneru send-cmd window virtualmove north
 
 # [
-meh - 0x21: paneru send-cmd mouse nextdisplay
-meh + cmd - 0x21: paneru send-cmd window nextdisplay && paneru send-cmd mouse nextdisplay
+meh - 0x21 : paneru send-cmd mouse nextdisplay
+meh + cmd - 0x21 : paneru send-cmd window nextdisplay
 
 meh - n : paneru send-cmd desktop focus south
 meh - p : paneru send-cmd desktop focus north
